@@ -1,5 +1,5 @@
-Name:
-Roll Number:
-Branch:
-Semester:
-Email:
+Name: Radhay Raman
+Roll Number: 2301010679
+Branch: B.Tech (CSE)
+Semester: 6
+Email: 2023516820.radhay@ug.sharda.ac.in
